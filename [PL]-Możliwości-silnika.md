@@ -5,6 +5,7 @@ Na tej stronie przedstawione są wszystkie cechy i możliwości silnika UniEngin
 * [**Silnik Walk**](https://github.com/Michciu/UniEngine/wiki/_preview#silnik-walk)
 * [**Panel Administratora**](https://github.com/Michciu/UniEngine/wiki/_preview#panel-administratora)
 * [**Automatyka**](https://github.com/Michciu/UniEngine/wiki/_preview#automatyka)
+* [**Rejestracja**](https://github.com/Michciu/UniEngine/wiki/_preview#rejestracja)
 
 # Wnętrze UniEngine
 * **Floty** - Całkowicie sprawny system flot, obliczający wszystkie floty zgodnie z ich poprawną kolejnością.
@@ -49,3 +50,12 @@ Na tej stronie przedstawione są wszystkie cechy i możliwości silnika UniEngin
 * **Przeliczanie statystyk** - szybki i optymalny system przeliczania statystyk graczy znajdujących się na serwerze. Wykonuje przebudowę statystyk serwera oraz rekordów serwera. Co jakiś czas dokonuje też optymalizacji odpowiednich tabel.
 * **Pakowanie Logów Graczy** - system pakujący wszystkie znalezione logi graczy (z folderów "action_logs") i pakuje je do jednego pliku. [System powinien być uruchamiany raz dziennie, by zmniejszyć zużycie przestrzeni dysku, o ile system logowania akcji graczy jest aktywny]
 * **Odśmiecanie Serwera** - system zajmujący się usuwaniem śmieci pozostawianych w bazie danych (jak np. stare wiadomości, niepotrzebne logi, stare zaproszenia do sojuszu). [System musi być uruchamiany co kilka minut, o ile włączone jest czasowe porzucanie planet]
+
+# Rejestracja
+* **AJAX** - strona jest w pełni oparta o AJAX, przez co użytkownik nie widzi przeładowań strony gdy kliknie przycisk "Rejestruj"
+* **Wsparcie dla wielu "universów"** - skrypt został przystosowany do obsługi wielu światów gry z jednego miejsca.
+* **Integracja z reCaptcha** - system domyślnie został przystosowany do obsługi systemu reCaptcha, utrudniającemu pracę wszelkim botom. Dodatkowo, istnieje możliwość łatwego włączenia i wyłączenia tego systemu.
+* **System aktywacji konta** - system umożliwia uwierzytelnianie kont email graczy poprzez wysłanie wiadomości aktywującej konto na podaną skrzynkę podczas rejestracji. Dodatkowo, istnieje możliwość udostępnienia graczowi możliwości zalogowania się do gry bez aktywacji, lecz tylko przez pewien okres czasu. System ten można łatwo włączyć i wyłączyć.
+* **Blokowanie niechcianych domen email** - system umożliwia blokowanie danych domen skrzynek pocztowych, co pozwala zabezpieczyć się przed np. skrzynkami tymczasowymi.
+* **Wybór galaktyki startowej** - gracz może wybrać, w której galaktyce chce rozpocząć grę
+* **Wspomaganie gracza** - system domyślnie ma uruchomioną opcję "wspomagania startu gracza". Opcja ta dodaje dodatkowe surowce wszystkim graczom, którzy zarejestrowali się przynajmniej jeden dzień później, niż dane universum zostało uruchomione (odpowiedzialna jest za to funkcja "CalculateBasicResourceSet")
