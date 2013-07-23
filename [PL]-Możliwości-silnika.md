@@ -2,11 +2,11 @@
 Na tej stronie przedstawione są wszystkie cechy i możliwości silnika UniEngine, pogrupowane wg. kategorii.
 
 * [**Wnętrze UniEngine**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#wn%C4%99trze-uniengine)
-* [**Silnik Walk**](https://github.com/Michciu/UniEngine/wiki/_preview#silnik-walk)
-* [**Panel Administratora**](https://github.com/Michciu/UniEngine/wiki/_preview#panel-administratora)
-* [**Automatyka**](https://github.com/Michciu/UniEngine/wiki/_preview#automatyka)
-* [**Rejestracja**](https://github.com/Michciu/UniEngine/wiki/_preview#rejestracja)
-* [**Budynki, Laboratorium, Stocznia**](https://github.com/Michciu/UniEngine/wiki/_preview#budynki-laboratorium-stocznia)
+* [**Silnik Walk**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#silnik-walk)
+* [**Panel Administratora**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#panel-administratora)
+* [**Automatyka**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#automatyka)
+* [**Rejestracja**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#rejestracja)
+* [**Budynki, Laboratorium, Stocznia**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#budynki-laboratorium-stocznia)
 
 # Wnętrze UniEngine
 * **Floty** - Całkowicie sprawny system flot, obliczający wszystkie floty zgodnie z ich poprawną kolejnością.
