@@ -6,6 +6,7 @@ Na tej stronie przedstawione są wszystkie cechy i możliwości silnika UniEngin
 * [**Panel Administratora**](https://github.com/Michciu/UniEngine/wiki/_preview#panel-administratora)
 * [**Automatyka**](https://github.com/Michciu/UniEngine/wiki/_preview#automatyka)
 * [**Rejestracja**](https://github.com/Michciu/UniEngine/wiki/_preview#rejestracja)
+* [**Budynki, Laboratorium, Stocznia**](https://github.com/Michciu/UniEngine/wiki/_preview#budynki-laboratorium-stocznia)
 
 # Wnętrze UniEngine
 * **Floty** - Całkowicie sprawny system flot, obliczający wszystkie floty zgodnie z ich poprawną kolejnością.
@@ -59,3 +60,11 @@ Na tej stronie przedstawione są wszystkie cechy i możliwości silnika UniEngin
 * **Blokowanie niechcianych domen email** - system umożliwia blokowanie danych domen skrzynek pocztowych, co pozwala zabezpieczyć się przed np. skrzynkami tymczasowymi.
 * **Wybór galaktyki startowej** - gracz może wybrać, w której galaktyce chce rozpocząć grę
 * **Wspomaganie gracza** - system domyślnie ma uruchomioną opcję "wspomagania startu gracza". Opcja ta dodaje dodatkowe surowce wszystkim graczom, którzy zarejestrowali się przynajmniej jeden dzień później, niż dane universum zostało uruchomione (odpowiedzialna jest za to funkcja "CalculateBasicResourceSet")
+
+# Budynki, Laboratorium, Stocznia
+* **Wygląd** - unikalny wygląd, niespotykany w innych silnikach. Wszystkie elementy możliwe do budowy/rozbudowy/rozwoju są zwarte, wszystkie są widoczne razem na ekranie, a przy braku wyboru widoczne jest krótkie podsumowanie danej planety/księżyca. Również kolejki są zawsze na wierzchu i widoczne bez przesuwania ekranu.
+* **Kolejki** - wszystkie trzy miejsca (budowa budynków, rozwój badań oraz tworzenie statków/systemów obronnych/rakiet) zostały wyposażone w kolejki ułatwiające rozgrywkę
+* **Wymagania technologiczne** - jeśli dany element (np. budynek) nie jest jeszcze dostępny ze względu na brak spełnionych warunków technologicznych, system pokaże co jeszcze należy zbadać.
+* **Podliczanie łącznych kosztów** - w Stoczni przed zatwierdzeniem dodania statków/obrony do budowy, gracz widzi łączny koszt dodawanych jednostek do kolejki.
+* **Integracja z obliczaniem flot** - systemy kolejek są w pełni zintegrowane z obliczaniem flot. Oznacza to, że przy obliczaniu flot, system wcześniej obliczy wszystkie kolejki i sprawdzi, czy np. jakaś nowa technologia nie została odkryta przed atakiem, lub czy nie zostały dobudowane nowe statki.
+* **Dwa schematy wyglądu** - użytkownik może wybrać, czy chce korzystać z nowego widoku list, czy może ze starego, wzorowanego na pierwszych wersjach OGame. [Uwaga, za tworzenie starego wyglądu list odpowiadają inne funkcje niż za nowy wygląd. Proszę mieć to na uwadze przy zmianach w tej sekcji gry]
