@@ -7,6 +7,7 @@ Na tej stronie przedstawione są wszystkie cechy i możliwości silnika UniEngin
 * [**Automatyka**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#automatyka)
 * [**Rejestracja**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#rejestracja)
 * [**Budynki, Laboratorium, Stocznia**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#budynki-laboratorium-stocznia)
+* [**Floty**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#floty)
 
 # Wnętrze UniEngine
 * **Floty** - Całkowicie sprawny system flot, obliczający wszystkie floty zgodnie z ich poprawną kolejnością.
@@ -68,3 +69,8 @@ Na tej stronie przedstawione są wszystkie cechy i możliwości silnika UniEngin
 * **Podliczanie łącznych kosztów** - w Stoczni przed zatwierdzeniem dodania statków/obrony do budowy, gracz widzi łączny koszt dodawanych jednostek do kolejki.
 * **Integracja z obliczaniem flot** - systemy kolejek są w pełni zintegrowane z obliczaniem flot. Oznacza to, że przy obliczaniu flot, system wcześniej obliczy wszystkie kolejki i sprawdzi, czy np. jakaś nowa technologia nie została odkryta przed atakiem, lub czy nie zostały dobudowane nowe statki.
 * **Dwa schematy wyglądu** - użytkownik może wybrać, czy chce korzystać z nowego widoku list, czy może ze starego, wzorowanego na pierwszych wersjach OGame. [Uwaga, za tworzenie starego wyglądu list odpowiadają inne funkcje niż za nowy wygląd. Proszę mieć to na uwadze przy zmianach w tej sekcji gry]
+
+# Floty
+* **Wysyłanie** - kolejne etapy wysyłania floty zostały odpowiednio przygotowane, by gracz jak najłatwiej mógł zaplanować i przygotować swoją flotę do odlotu. We wszystkich etapach dostępne są dynamiczne liczniki czasu pokazujące czas dolotu i powrotu floty. Dodatkowo, w ostatnim kroku gracz widzi gdzie wysyła swoją flotę, by miał pewność, że wszystko poszło zgodnie z planem.
+* **Lista lecących flot** - tu gracz również znajdzie dynamiczne liczniki czasu pokazujące czas dolotu i powrotu floty. Dodatkowo, w przypadku chęci zawrócenia floty, gracz widzi, ile czasu zajmie powrót floty na pozycję startową.
+* **Zakładanie związków flot** - zakładanie związków zostało uproszone do maksimum. Po założeniu nowego związku dla danej floty, wystarczy przenieść z widocznej listy osoby, które gracz chce zaprosić do danego związku. W tym samym czasie wyznaczeniu gracze otrzymują wiadomość z zaproszeniem do związku, z możliwością szybkiego dołączenia do niego za pomocą jednego kliknięcia. Dodatkowo, po założeniu związku, gracz może bardzo szybko dołączać własne floty do niego poprzez zaznaczenie odpowiedniej opcji na liście flot.
