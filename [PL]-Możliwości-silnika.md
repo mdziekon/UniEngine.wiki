@@ -9,7 +9,7 @@ Na tej stronie przedstawione są wszystkie cechy i możliwości silnika UniEngin
 * [**Budynki, Laboratorium, Stocznia**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#budynki-laboratorium-stocznia)
 * [**Floty**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#floty)
 * [**Zadania**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#zadania)
-* [**Wiadomości**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#zadania)
+* [**Wiadomości**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#wiadomości)
 
 # Wnętrze UniEngine
 * **Floty** - Całkowicie sprawny system flot, obliczający wszystkie floty zgodnie z ich poprawną kolejnością.
