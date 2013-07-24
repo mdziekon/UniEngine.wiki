@@ -8,6 +8,8 @@ Na tej stronie przedstawione są wszystkie cechy i możliwości silnika UniEngin
 * [**Rejestracja**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#rejestracja)
 * [**Budynki, Laboratorium, Stocznia**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#budynki-laboratorium-stocznia)
 * [**Floty**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#floty)
+* [**Zadania**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#zadania)
+* [**Wiadomości**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#zadania)
 
 # Wnętrze UniEngine
 * **Floty** - Całkowicie sprawny system flot, obliczający wszystkie floty zgodnie z ich poprawną kolejnością.
@@ -74,3 +76,14 @@ Na tej stronie przedstawione są wszystkie cechy i możliwości silnika UniEngin
 * **Wysyłanie** - kolejne etapy wysyłania floty zostały odpowiednio przygotowane, by gracz jak najłatwiej mógł zaplanować i przygotować swoją flotę do odlotu. We wszystkich etapach dostępne są dynamiczne liczniki czasu pokazujące czas dolotu i powrotu floty. Dodatkowo, w ostatnim kroku gracz widzi gdzie wysyła swoją flotę, by miał pewność, że wszystko poszło zgodnie z planem.
 * **Lista lecących flot** - tu gracz również znajdzie dynamiczne liczniki czasu pokazujące czas dolotu i powrotu floty. Dodatkowo, w przypadku chęci zawrócenia floty, gracz widzi, ile czasu zajmie powrót floty na pozycję startową.
 * **Zakładanie związków flot** - zakładanie związków zostało uproszone do maksimum. Po założeniu nowego związku dla danej floty, wystarczy przenieść z widocznej listy osoby, które gracz chce zaprosić do danego związku. W tym samym czasie wyznaczeniu gracze otrzymują wiadomość z zaproszeniem do związku, z możliwością szybkiego dołączenia do niego za pomocą jednego kliknięcia. Dodatkowo, po założeniu związku, gracz może bardzo szybko dołączać własne floty do niego poprzez zaznaczenie odpowiedniej opcji na liście flot.
+
+# Zadania
+* **Mnogość zadań** - obecnie silnik posiada ponad 100 zadań podzielonych na kilka kategorii, o zróżnicowanym poziomie trudności. [Zadania zostały przystosowane do dużej prędkości serwera, więc przed uruchomieniem własnego zaleca się przejrzenie wymagań i nagród oraz dostosowanie ich pod własne potrzeby]
+* **Elastyczność systemu** - dodawanie nowych zadań do systemu jest bardzo proste i nie wymaga dużych modyfikacji kodu. System opiera się na wyzwalaczach, które umożliwiają sprawdzanie wykonania zadania tylko wtedy, kiedy jest to potrzebne.
+* **Ciągłość w sprawdzaniu** - system automatycznie sprawdza wykonanie zadań, przez co gracz nie musi wchodzić na żadne dodatkowe strony, by sprawdzić czy wykonał zadanie i otrzymał nagrodę (system pokazuje wysuwające się powiadomienie, gdy gracz wykona zadanie).
+
+# Wiadomości
+* **Wygodny system** - Wiadomości można przeglądać zarówno wg. kategorii jak i wszystkie jednocześnie - wtedy są odpowiednio kolorowane wg. kategorii. Każda nowa wiadomość jest odpowiednio oznaczona, dzięki czemu gracz od razu wie, której wiadomości jeszcze nie przeczytał.
+* **Dynamiczny system konwersacji** - przy rozmowie między graczami, system domyślnie pokazuje tylko ostatnią, najnowsza otrzymaną wiadomość, co pozwala zaoszczędzić miejsce na liście wiadomości. Gracz może też w łatwy sposób obejrzeć przebieg całej konwersacji z jednego miejsca, rozwijając wiadomość.
+* **Konwertowanie raportów wojennych** - do każdego raportu wojennego dołączona jest opcja umożliwiająca konwersję raportu do BBCode, co umożliwia graczowi wklejenie swojej potyczki np. na Forum
+* **Zwijanie raportów szpiegowskich** - każdy raport szpiegowski może być automatycznie zwinięty lub rozwinięty, w zależności od ustawień gracza.
