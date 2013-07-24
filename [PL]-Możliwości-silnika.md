@@ -10,6 +10,7 @@ Na tej stronie przedstawione są wszystkie cechy i możliwości silnika UniEngin
 * [**Floty**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#floty)
 * [**Zadania**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#zadania)
 * [**Wiadomości**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#wiadomości)
+* [**Sojusze**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#sojusze)
 
 # Wnętrze UniEngine
 * **Floty** - Całkowicie sprawny system flot, obliczający wszystkie floty zgodnie z ich poprawną kolejnością.
@@ -87,3 +88,9 @@ Na tej stronie przedstawione są wszystkie cechy i możliwości silnika UniEngin
 * **Dynamiczny system konwersacji** - przy rozmowie między graczami, system domyślnie pokazuje tylko ostatnią, najnowsza otrzymaną wiadomość, co pozwala zaoszczędzić miejsce na liście wiadomości. Gracz może też w łatwy sposób obejrzeć przebieg całej konwersacji z jednego miejsca, rozwijając wiadomość.
 * **Konwertowanie raportów wojennych** - do każdego raportu wojennego dołączona jest opcja umożliwiająca konwersję raportu do BBCode, co umożliwia graczowi wklejenie swojej potyczki np. na Forum
 * **Zwijanie raportów szpiegowskich** - każdy raport szpiegowski może być automatycznie zwinięty lub rozwinięty, w zależności od ustawień gracza.
+
+# Sojusze
+* **Zarządzanie sojuszem** - gracze odpowiedzialni za zarządzanie sojuszem mają szeroki wachlarz dostępnych funkcji ułatwiających prowadzenie sojuszu - listę graczy, system rang, listę podań i w końcu wiadomości masowe.
+* **Zaproszenia** - gracze z odpowiednią rangą (nadaną przez zarządcę sojuszu) mogą wysyłać zaproszenia do innych graczy, by ci dołączyli do ich sojuszu. Zaproszenia działają w pełni automatycznie, wystarczy że gracz zaakceptuje zaproszenie, a automatycznie znajdzie się w nowym sojuszu.
+* **Chat sojuszu** - gracze w sojuszu mają do dyspozycji własny chat, na którym tylko oni będą mogli ze sobą rozmawiać i wymieniać informacjami.
+* **System paktów** - sojusze mogą między sobą nawiązywać porozumienia w formie paktów. Obecnie istnieją cztery rodzaje paktów: o nieagresji, handlowy, obronny i militarny. Nawiązywanie paktów udostępnia dodatkowe opcje, np. zakładanie Związku flot dla dwóch sojuszy jednocześnie.
