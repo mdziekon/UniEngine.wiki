@@ -3,6 +3,7 @@ Na tej stronie przedstawione są wszystkie cechy i możliwości silnika UniEngin
 
 * [**Wnętrze UniEngine**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#wn%C4%99trze-uniengine)
 * [**Silnik Walk**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#silnik-walk)
+* [**Ataki Rakietowe**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#ataki-rakietowe)
 * [**Panel Administratora**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#panel-administratora)
 * [**Automatyka**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#automatyka)
 * [**Rejestracja**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#rejestracja)
@@ -11,6 +12,13 @@ Na tej stronie przedstawione są wszystkie cechy i możliwości silnika UniEngin
 * [**Zadania**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#zadania)
 * [**Wiadomości**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#wiadomości)
 * [**Sojusze**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#sojusze)
+* [**Galaktyka**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#galaktyka)
+* [**Handlarz**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#handlarz)
+* [**Demontownia**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#demontownia)
+* [**Lista Ataków**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#lista-ataków)
+* [**Chat**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#chat)
+* [**Polecanie graczy**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#polecanie-graczy)
+
 
 # Wnętrze UniEngine
 * **Floty** - Całkowicie sprawny system flot, obliczający wszystkie floty zgodnie z ich poprawną kolejnością.
@@ -24,12 +32,20 @@ Na tej stronie przedstawione są wszystkie cechy i możliwości silnika UniEngin
 
 
 # Silnik walk
-* Oryginalny, napisany od podstaw specjalnie dla UniEngine
-* Szybkość działania - wielkie bitwy są obliczane w kilka, kilkanaście milisekund
-* Pełna obsługa Ataków Związku Sojuszu (z ang. ACS - Alliance Combat System)
-* Pełna obsługa Szybkich Dział (oraz możliwość wyłączenia ich)
-* Obsługa zwiększania mocy broni poprzez rozwój innych technologii niż "Technologia bojowa" (np. Technologia Laserowa, Plazmowa, Strumień Dezintegracyjny) - możliwość ustawienia w pliku "includes/vars_militaryupgrades.php"
-* Silnik zwraca dodatkowe statystyki bitwy - wkład ataku danego gracza w związku do bitwy oraz ile jednostek wroga zniszczyły statki danego gracza
+* **Oryginalny**, napisany od podstaw specjalnie dla UniEngine
+* **Szybkość działania** - wielkie bitwy są obliczane w kilka, kilkanaście milisekund
+* **Pełna obsługa Ataków Związku Sojuszu** (z ang. ACS - Alliance Combat System)
+* **Pełna obsługa Szybkich Dział** (oraz możliwość wyłączenia ich)
+* **Obsługa zwiększania mocy broni** poprzez rozwój innych technologii niż "Technologia bojowa" (np. Technologia Laserowa, Plazmowa, Strumień Dezintegracyjny) - możliwość ustawienia w pliku "includes/vars_militaryupgrades.php"
+* **Silnik zwraca dodatkowe statystyki bitwy** - wkład ataku danego gracza w związku do bitwy oraz ile jednostek wroga zniszczyły statki danego gracza
+* **Symulator Walk** - silnik został przygotowany tak, by bezproblemowo można go było używać do symulowania walk przed realnymi atakami.
+
+# Ataki Rakietowe
+* **Oryginalny**, napisany od podstaw silnik ataków rakietowych, specjalnie przystosowany do UniEngine
+* **Zasada ataku obszarowego** - jedna rakieta nie niszczy nominalnie tylko jednego systemu obronnego, lecz ataku "konkretny obszar". Oznacza to, że przy dostatecznej mocy rakiety, jest ona w stanie zniszczyć wszystkie systemy obronne w obszarze pola rażenia. Zasięg pola rażenia jest obliczany w skali logarytmicznej, więc im bardziej rozwijane są rakiety, tym trudniej zwiększyć ich zasięg rażenia.
+* **Obsługa pól zniszczeń** - programista ma możliwość ustalenia, jaki procent ze zniszczonych systemów obronnych zostanie wyrzucony na orbitę, przez co utworzy pole zniszczeń. Oczywiście, można całkowicie wyłączyć tą opcję.
+* **Nakierowanie rakiet** - gracz może przed atakiem wybrać typ systemów obronnych, który powinien być priorytetem dla rakiet.
+* **Symulator Ataków Rakietowych** - silnik ataków rakietowych został napisany tak, by bezproblemowo umożliwiał symulację ataków przed ich rzeczywistym wysłaniem.
 
 # Panel Administratora
 * **Zaawansowana wyszukiwarka graczy** - możliwość filtrowania wg. nazwy gracza, jego ID, sojuszu (lub jego ID) do którego należy, IP z którego kiedykolwiek się logował lub rejestrował. Możliwość filtrowania graczy online, na urlopie, zbanowanych, ze statusem kasacji konta, ze statusem "bota", statusem aktywności konta czy obecności w jakimkolwiek sojuszu. Możliwość "multiwyszukiwania" (kilka wartości naraz).
@@ -76,6 +92,7 @@ Na tej stronie przedstawione są wszystkie cechy i możliwości silnika UniEngin
 # Floty
 * **Wysyłanie** - kolejne etapy wysyłania floty zostały odpowiednio przygotowane, by gracz jak najłatwiej mógł zaplanować i przygotować swoją flotę do odlotu. We wszystkich etapach dostępne są dynamiczne liczniki czasu pokazujące czas dolotu i powrotu floty. Dodatkowo, w ostatnim kroku gracz widzi gdzie wysyła swoją flotę, by miał pewność, że wszystko poszło zgodnie z planem.
 * **Lista lecących flot** - tu gracz również znajdzie dynamiczne liczniki czasu pokazujące czas dolotu i powrotu floty. Dodatkowo, w przypadku chęci zawrócenia floty, gracz widzi, ile czasu zajmie powrót floty na pozycję startową.
+* **Kolorowanie misji** - gracz ma możliwość ustawienia kolorów dla każdej z misji flot z osobna. Dzięki temu o wiele łatwiej rozpoznawać lecące floty w Podglądzie.
 * **Zakładanie związków flot** - zakładanie związków zostało uproszone do maksimum. Po założeniu nowego związku dla danej floty, wystarczy przenieść z widocznej listy osoby, które gracz chce zaprosić do danego związku. W tym samym czasie wyznaczeniu gracze otrzymują wiadomość z zaproszeniem do związku, z możliwością szybkiego dołączenia do niego za pomocą jednego kliknięcia. Dodatkowo, po założeniu związku, gracz może bardzo szybko dołączać własne floty do niego poprzez zaznaczenie odpowiedniej opcji na liście flot.
 
 # Zadania
@@ -94,3 +111,30 @@ Na tej stronie przedstawione są wszystkie cechy i możliwości silnika UniEngin
 * **Zaproszenia** - gracze z odpowiednią rangą (nadaną przez zarządcę sojuszu) mogą wysyłać zaproszenia do innych graczy, by ci dołączyli do ich sojuszu. Zaproszenia działają w pełni automatycznie, wystarczy że gracz zaakceptuje zaproszenie, a automatycznie znajdzie się w nowym sojuszu.
 * **Chat sojuszu** - gracze w sojuszu mają do dyspozycji własny chat, na którym tylko oni będą mogli ze sobą rozmawiać i wymieniać informacjami.
 * **System paktów** - sojusze mogą między sobą nawiązywać porozumienia w formie paktów. Obecnie istnieją cztery rodzaje paktów: o nieagresji, handlowy, obronny i militarny. Nawiązywanie paktów udostępnia dodatkowe opcje, np. zakładanie Związku flot dla dwóch sojuszy jednocześnie.
+
+# Galaktyka
+* **AJAX** - cały widok galaktyki jest oparty o dynamiczne ładowanie za pomocą AJAXa, wliczając w to szybkie wysyłanie flot, ataki rakietowe czy kolonizację. Dodatkowo, gracz ma możliwość wyłączenia tej opcji i przeglądania galaktyki w normalnym widoku ładującym każdą stronę osobno w całości.
+* **Avatary** - gracz ma możliwość włączenia i wyłączania wyświetlania Avatarów innych graczy na żądanie.
+
+# Handlarz
+* **Kupno/Sprzedaż** - handlarz umożliwia zarówno kupno jak i sprzedaż surowców, przez co łatwiej wymieniać surowce. Dodatkowo, np. jeśli chcemy sprzedać metal i otrzymać w zamian 100 jednostek kryształu, możemy wpisać właśnie ile kryształu nam potrzeba, a system automatycznie wpisze odpowiednią ilość metalu.
+* **Autokonwersja** - handlarz umożliwia konwertowanie wpisanej ilości surowca na inne wg. wag procentowych: możemy określić ile procent jednego surowca ma zostać zamienione na drugi, a ile procent na kolejny surowiec.
+* **Dynamiczne wpisywanie** - system odpowiednio poinformuje gracza, jeśli przekroczył ilość dostępnych surowców
+* **Restrykcje dostępu** - handlarz został przystosowany do działania w trybach: darmowym, dostępnym tylko dla Konta Pro oraz dostępny na określoną ilość użyć. Programista może swobodnie wybrać, która opcja najbardziej odpowiada profilowi jego serwera.
+
+# Demontownia
+* **Wygląd** - zwarty wygląd (podobny do tego ze Stoczni) ułatwia korzystanie z demontowni
+* **Dynamiczne przeliczanie zysków** - system na bieżąco pokazuje graczowi ile surowców otrzyma po zdemontowaniu jednostek w specjalnym bocznym panelu.
+
+# Lista Ataków
+* **Zasada działania** - ten system odpowiada za wyświetlanie wszystkich ataków z jednego dnia na konkretnych graczy i konkretne planety. Umożliwia to szybkie sprawdzenie, czy nie przekroczono limitu ataków ustalonego przez Regułę Bashu w Regulaminie.
+
+# Chat
+* **Pełna integracja** - chat serwera jest w pełni zintegrowany z grą. Nie trzeba tworzyć dodatkowych kont i nic ustawiać - każdy piszący na chacie podpisuje się swoim nickiem z gry.
+* **AJAX i inteligencja systemu** - chat został całkowicie oparty o AJAXie oraz przystosowany tak, by zużywał jak najmniej czasu procesora serwera oraz transferu zarówno serwera jak i użytkownika. Pobiera tylko nowe dane, a stare utrzymuje w pamięci przeglądarki. Dodatkowo, w przypadku długiego braku aktywności na chacie, system będzie zwiększał odstępy między kolejnymi pobraniami danych do czasu, aż nie pojawi się jakaś aktywność.
+* **Powiadomienia w przeglądarce** - chat został przygotowany tak, by można go było uruchomić w osobnej karcie przeglądarki i pozostawić tam, póki nie będzie żadnej aktywności. System działa podobnie do tego znanego np. z Facebooka - zmienia tytuł karty, gdy nadejdzie nowa wiadomość.
+* **Powiadomienia poza chatem** - jeśli gracz jest poza czatem ale ciągle w grze, na górnym pasku gry będą pokazywać się proste powiadomienia o liczbie nieprzeczytanych wiadomości z chatu.
+* **Opcje zarządzania** - obsługa gry ma możliwość bezproblemowego usuwania wpisów, ich edytowania, oraz zyskuje możliwość ukrycia swojej obecności na chacie (zwykli gracze nie będą widzieć nicku np. administratora na liście dostępnych osób)
+
+# Polecanie graczy
+* **Zasada działania** - każdy gracz otrzymuje własny link polecający. Jeśli z tego linku zarejestruje się nowy gracz, ląduje on na liście poleconych graczy właściciela linku. Jeśli ta osoba kiedykolwiek doładuje swoje konto Ciemną Energią, osoba polecająca zawsze otrzyma prowizję od tego doładowania na swoje konto.
