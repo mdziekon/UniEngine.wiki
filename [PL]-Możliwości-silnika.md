@@ -1,4 +1,3 @@
-**(Ta strona nie jest jeszcze kompletna)**  
 Na tej stronie przedstawione są wszystkie cechy i możliwości silnika UniEngine, pogrupowane wg. kategorii.
 
 * [**Wnętrze UniEngine**](https://github.com/Michciu/UniEngine/wiki/[PL]-Możliwości-silnika#wn%C4%99trze-uniengine)
