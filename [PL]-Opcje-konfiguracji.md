@@ -2,7 +2,7 @@
 Na tej stronie znajduje się opis wszystkich ustawień serwera jakie można znaleźć w bazie danych i plikach konfiguracji.
 
 * [**Baza danych**](https://github.com/Michciu/UniEngine/wiki/%5BPL%5D-Opcje-konfiguracji#baza-danych)
-* [**Plik "includes/constants.php"**](https://github.com/Michciu/UniEngine/wiki/%5BPL%5D-Opcje-konfiguracji#baza-danych)
+* [**Plik "includes/constants.php"**](https://github.com/Michciu/UniEngine/wiki/%5BPL%5D-Opcje-konfiguracji#plik-includesconstantsphp)
 
 **Opcja zaznaczona wykrzyknikiem (!) to zmienna systemowa, które zalecamy nie zmieniać o ile nie ma takiej potrzeby**
 
