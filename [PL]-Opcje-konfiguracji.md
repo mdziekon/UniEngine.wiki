@@ -92,38 +92,38 @@ Na tej stronie znajduje się opis wszystkich ustawień serwera jakie można znal
 * `MORALE_DROPINTERVAL_NEGATIVE` - Czas co jaki spadają negatywne morale o 1% [Sekundy]
 * `MORALE_POSITIVE (!)` - Stała systemu morali, pozytywne morale
 * `MORALE_NEGATIVE (!)` - Stała systemu morali, negatywne morale
-* `MORALE_BONUS_SOLOIDLERSTEAL` - Wymagany poziom morali, aby otrzymać bonus "MORALE_BONUS_SOLOIDLERSTEAL_STEALPERCENT"
+* `MORALE_BONUS_SOLOIDLERSTEAL` - Wymagany poziom morali, aby otrzymać bonus `MORALE_BONUS_SOLOIDLERSTEAL_STEALPERCENT`
 * `MORALE_BONUS_SOLOIDLERSTEAL_STEALPERCENT` - Bonus, procentowa ilość surowców jaka będzie rabowana podczas ataku na "Idlera" [100 to 100%]
-* `MORALE_BONUS_FLEETSPEEDUP1` - 
-* `MORALE_BONUS_FLEETSPEEDUP1_VALUE` - 
-* `MORALE_BONUS_FLEETSPEEDUP2` - 
-* `MORALE_BONUS_FLEETSPEEDUP2_VALUE` - 
-* `MORALE_BONUS_FLEETPOWERUP1` - 
-* `MORALE_BONUS_FLEETPOWERUP1_FACTOR` - 
-* `MORALE_BONUS_FLEETSHIELDUP1` - 
-* `MORALE_BONUS_FLEETSHIELDUP1_FACTOR` - 
-* `MORALE_BONUS_FLEETSDADDITION` - 
-* `MORALE_BONUS_FLEETSDADDITION_VALUE` - 
-* `MORALE_PENALTY_EMPTYSPYREPORT` - 
-* `MORALE_PENALTY_EMPTYSPYREPORT_CHANCE` - 
-* `MORALE_PENALTY_FLEETSLOWDOWN` - 
-* `MORALE_PENALTY_FLEETSLOWDOWN_VALUE` - 
-* `MORALE_PENALTY_IDLERSTEAL` - 
-* `MORALE_PENALTY_IDLERSTEAL_STEALPERCENT` - 
-* `MORALE_PENALTY_STEAL` - 
-* `MORALE_PENALTY_STEAL_STEALPERCENT` - 
-* `MORALE_PENALTY_RESOURCELOSE` - 
-* `MORALE_PENALTY_RESOURCELOSE_STEALPERCENT` - 
-* `MORALE_PENALTY_FLEETSHIELDDOWN1` - 
-* `MORALE_PENALTY_FLEETSHIELDDOWN1_FACTOR` - 
-* `MORALE_PENALTY_FLEETSHIELDDOWN2` - 
-* `MORALE_PENALTY_FLEETSHIELDDOWN2_FACTOR` - 
-* `MORALE_PENALTY_FLEETPOWERDOWN1` - 
-* `MORALE_PENALTY_FLEETPOWERDOWN1_FACTOR` - 
-* `MORALE_PENALTY_FLEETPOWERDOWN2` - 
-* `MORALE_PENALTY_FLEETPOWERDOWN2_FACTOR` - 
-* `MORALE_PENALTY_FLEETSDDOWN` - 
-* `MORALE_PENALTY_FLEETSDDOWN_FACTOR` - 
+* `MORALE_BONUS_FLEETSPEEDUP1` - Wymagany poziom morali, aby móc korzystać z dodatkowej wartości prędkości floty (związane z `MORALE_BONUS_FLEETSPEEDUP1_VALUE`)
+* `MORALE_BONUS_FLEETSPEEDUP1_VALUE` - Jaką dodatkową wartość prędkości udostępnić użytkownikowi (1 to 1%) (związane z `MORALE_BONUS_FLEETSPEEDUP1`)
+* `MORALE_BONUS_FLEETSPEEDUP2` - Wymagany poziom morali, aby móc korzystać z dodatkowej wartości prędkości floty (związane z `MORALE_BONUS_FLEETSPEEDUP2_VALUE`)
+* `MORALE_BONUS_FLEETSPEEDUP2_VALUE` - Jaką dodatkową wartość prędkości udostępnić użytkownikowi (1 to 1%) (związane z `MORALE_BONUS_FLEETSPEEDUP2`)
+* `MORALE_BONUS_FLEETPOWERUP1` - Wymagany poziom morali do wzmocnienia siły ataku floty (związane z `MORALE_BONUS_FLEETPOWERUP1_FACTOR`)
+* `MORALE_BONUS_FLEETPOWERUP1_FACTOR` - Współczynnik wzrostu siły ataku floty (1 to 100% mocy) (związane z `MORALE_BONUS_FLEETPOWERUP1`)
+* `MORALE_BONUS_FLEETSHIELDUP1` - Wymagany poziom morali do wzmocnienia siły tarcz floty (związane z `MORALE_BONUS_FLEETSHIELDUP1_FACTOR`)
+* `MORALE_BONUS_FLEETSHIELDUP1_FACTOR` - Współczynnik wzrostu siły tarcz floty (1 to 100% mocy) (związane z `MORALE_BONUS_FLEETSHIELDUP1`)
+* `MORALE_BONUS_FLEETSDADDITION` - Wymagany poziom morali do ulepszenia szybkich dział floty (związane z `MORALE_BONUS_FLEETSDADDITION_VALUE`)
+* `MORALE_BONUS_FLEETSDADDITION_VALUE` - Ilość dodatkowych szybkich dział, jakie mają otrzymać statki floty (zwiększa wartość wszystkich szybkich dział każdego typu statku) (1 to jeden dodatkowy strzał) (związane z `MORALE_BONUS_FLEETSDADDITION`)
+* `MORALE_PENALTY_EMPTYSPYREPORT` - Wymagany poziom morali do aktywacji kary w postaci szansy na pusty raport szpiegowski (związane z `MORALE_PENALTY_EMPTYSPYREPORT_CHANCE`)
+* `MORALE_PENALTY_EMPTYSPYREPORT_CHANCE` - Szansa na pusty raport szpiegowski (100 to 100%) (związane z `MORALE_PENALTY_EMPTYSPYREPORT`)
+* `MORALE_PENALTY_FLEETSLOWDOWN` - Wymagany poziom morali do aktywacji kary w postaci spowolnienia flot (związane z `MORALE_PENALTY_FLEETSLOWDOWN_VALUE`)
+* `MORALE_PENALTY_FLEETSLOWDOWN_VALUE` - Współczynnik spowolnienia flot (1 to 100% nominalnej wartości floty) (związane z `MORALE_PENALTY_FLEETSLOWDOWN`)
+* `MORALE_PENALTY_IDLERSTEAL` - Wymagany poziom morali do aktywacji kary w postaci spadku procentowej wartości rabunku na graczach nieaktywnych ("idlerach") (związane z `MORALE_PENALTY_IDLERSTEAL_STEALPERCENT`)
+* `MORALE_PENALTY_IDLERSTEAL_STEALPERCENT` - Procentowa wartość rabunku surowców na graczu nieaktywnym (100 to 100% rabunku surowców) (związane z `MORALE_PENALTY_IDLERSTEAL`)
+* `MORALE_PENALTY_STEAL` - Wymagany poziom morali do aktywacji kary w postaci spadku procentowej wartości rabunku na graczach aktywnych (związane z `MORALE_PENALTY_STEAL_STEALPERCENT`)
+* `MORALE_PENALTY_STEAL_STEALPERCENT` - Procentowa wartość rabunku surowców na graczu aktywnym (100 to 100% rabunku surowców) (związane z `MORALE_PENALTY_STEAL`)
+* `MORALE_PENALTY_RESOURCELOSE` - Wymagany poziom morali do aktywacji kary w postaci zwiększonych strat podczas rabunku przez innego gracza z własnej planety/księżyca (związane z `MORALE_PENALTY_RESOURCELOSE_STEALPERCENT`)
+* `MORALE_PENALTY_RESOURCELOSE_STEALPERCENT` - Procentowa wartość straty surowców podczas rabunku innego gracza (100 to 100% rabunku surowców) (związane z `MORALE_PENALTY_RESOURCELOSE`)
+* `MORALE_PENALTY_FLEETSHIELDDOWN1` -  Wymagany poziom morali do aktywacji kary w postaci spadku mocy tarcz floty (związane z `MORALE_PENALTY_FLEETSHIELDDOWN1_FACTOR`)
+* `MORALE_PENALTY_FLEETSHIELDDOWN1_FACTOR` - Współczynnik spadku mocy tarcz floty (100 to 100% wartości nominalnej) (związane z `MORALE_PENALTY_FLEETSHIELDDOWN1`)
+* `MORALE_PENALTY_FLEETSHIELDDOWN2` -  Wymagany poziom morali do aktywacji kary w postaci spadku mocy tarcz floty (związane z `MORALE_PENALTY_FLEETSHIELDDOWN2_FACTOR`)
+* `MORALE_PENALTY_FLEETSHIELDDOWN2_FACTOR` - Współczynnik spadku mocy tarcz floty (100 to 100% wartości nominalnej) (związane z `MORALE_PENALTY_FLEETSHIELDDOWN2`)
+* `MORALE_PENALTY_FLEETPOWERDOWN1` -  Wymagany poziom morali do aktywacji kary w postaci spadku siły ataku floty (związane z `MORALE_PENALTY_FLEETPOWERDOWN1_FACTOR`)
+* `MORALE_PENALTY_FLEETPOWERDOWN1_FACTOR` - Współczynnik spadku siły ataku floty (100 to 100% wartości nominalnej) (związane z `MORALE_PENALTY_FLEETPOWERDOWN1`)
+* `MORALE_PENALTY_FLEETPOWERDOWN2` - Wymagany poziom morali do aktywacji kary w postaci spadku siły ataku floty (związane z `MORALE_PENALTY_FLEETPOWERDOWN2_FACTOR`)
+* `MORALE_PENALTY_FLEETPOWERDOWN2_FACTOR` - Współczynnik spadku siły ataku floty (100 to 100% wartości nominalnej) (związane z `MORALE_PENALTY_FLEETPOWERDOWN2`)
+* `MORALE_PENALTY_FLEETSDDOWN` - Wymagany poziom morali do aktywacji kary w postaci spadku użycia szybkich dział floty (związane z `MORALE_PENALTY_FLEETSDDOWN_FACTOR`)
+* `MORALE_PENALTY_FLEETSDDOWN_FACTOR` - Współczynnik spadku użycia szybkich dział floty (1 to 100% wartości nominalnej) (związane z `MORALE_PENALTY_FLEETSDDOWN`)
 * `AUTHLEVEL_GAMEOWNER` - Poziom dostępu dla rangi "Właściciel serwera"
 * `AUTHLEVEL_PROGRAMMER` - Poziom dostępu dla rangi "Programista"
 * `AUTHLEVEL_MAINADMIN` - Poziom dostępu dla rangi "Główny administrator"
